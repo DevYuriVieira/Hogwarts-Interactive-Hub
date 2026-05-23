@@ -8,6 +8,10 @@
 ![Architecture](https://img.shields.io/badge/Architecture-Clean-4CAF50?style=for-the-badge)
 ![SPA](https://img.shields.io/badge/Application-SPA-purple?style=for-the-badge)
 
+### 🌐 Live Demo
+
+[Open Hogwarts Interactive Hub](https://devyurivieira.github.io/Hogwarts-Interactive-Hub/)
+
 ### An immersive Wizarding World experience built with pure Vanilla JavaScript.
 
 </div>
