@@ -73,6 +73,30 @@ const GAMES = [
     },
     {
         id: 7,
+        title: "Harry Potter e o Enigma do Príncipe",
+        titleEn: "Harry Potter and the Half-Blood Prince",
+        year: 2009,
+        platforms: ['PS2', 'PS3', 'PSP', 'Xbox 360', 'Wii', 'PC', 'NDS'],
+        genre: 'Aventura / Poções & Duelos',
+        emoji: '<i class="fa-solid fa-flask"></i>',
+        gradient: 'linear-gradient(135deg, #1b4f72, #2874a6, #5499c7)',
+        synopsis: 'Prepare poções no livro do Príncipe Mestiço, participe do Clube de Duelos, jogue Quadribol pela Grifinória e explore os mistérios sombrios de Hogwarts.',
+        poster: "src/assets/images/posters/games/hp_game_hbp.jpg"
+    },
+    {
+        id: 8,
+        title: "Harry Potter e as Relíquias da Morte - Parte 1",
+        titleEn: "Harry Potter and the Deathly Hallows - Part 1",
+        year: 2010,
+        platforms: ['PS3', 'Xbox 360', 'Wii', 'PC', 'NDS'],
+        genre: 'Ação / Tiro em Terceira Pessoa',
+        emoji: '<i class="fa-solid fa-wand-sparkles"></i>',
+        gradient: 'linear-gradient(135deg, #2c3e50, #4a607a, #7f8c8d)',
+        synopsis: 'Em fuga fora de Hogwarts, enfrente Comensais da Morte e Sequestradores com feitiços em combate direto enquanto busca e destrói as primeiras Horcruxes.',
+        poster: "src/assets/images/posters/games/hp_game_dh1.jpg"
+    },
+    {
+        id: 9,
         title: "LEGO Harry Potter: Anos 1-4",
         titleEn: "LEGO Harry Potter: Years 1-4",
         year: 2010,
@@ -84,7 +108,19 @@ const GAMES = [
         poster: "src/assets/images/posters/games/hp_game_7.jpg"
     },
     {
-        id: 8,
+        id: 10,
+        title: "Harry Potter e as Relíquias da Morte - Parte 2",
+        titleEn: "Harry Potter and the Deathly Hallows - Part 2",
+        year: 2011,
+        platforms: ['PS3', 'Xbox 360', 'Wii', 'PC', 'NDS'],
+        genre: 'Ação / Batalha Final',
+        emoji: '<i class="fa-solid fa-bolt"></i>',
+        gradient: 'linear-gradient(135deg, #1a1a2e, #16213e, #c0392b)',
+        synopsis: 'Assuma o controle de Harry, Hermione, Ron, Neville e outros bruxos na épica Batalha de Hogwarts até o confronto final contra Lord Voldemort.',
+        poster: "src/assets/images/posters/games/hp_game_dh2.jpg"
+    },
+    {
+        id: 11,
         title: "LEGO Harry Potter: Anos 5-7",
         titleEn: "LEGO Harry Potter: Years 5-7",
         year: 2011,
@@ -96,7 +132,7 @@ const GAMES = [
         poster: "src/assets/images/posters/games/hp_game_8.jpg"
     },
     {
-        id: 9,
+        id: 12,
         title: "Hogwarts Legacy",
         titleEn: "Hogwarts Legacy",
         year: 2023,
@@ -108,7 +144,7 @@ const GAMES = [
         poster: "src/assets/images/posters/games/hp_game_9.jpg"
     },
     {
-        id: 10,
+        id: 13,
         title: "Harry Potter: Quidditch Champions",
         titleEn: "Harry Potter: Quidditch Champions",
         year: 2024,
