@@ -93,7 +93,7 @@ const GAMES = [
         emoji: '<i class="fa-solid fa-wand-sparkles"></i>',
         gradient: 'linear-gradient(135deg, #2c3e50, #4a607a, #7f8c8d)',
         synopsis: 'Em fuga fora de Hogwarts, enfrente Comensais da Morte e Sequestradores com feitiços em combate direto enquanto busca e destrói as primeiras Horcruxes.',
-        poster: "src/assets/images/posters/games/hp_game_dh1.jpg"
+        poster: "src/assets/images/posters/games/hp_game_dh1_v2.jpg"
     },
     {
         id: 9,
